@@ -1,0 +1,39 @@
+{
+  "heading": "SE6_Descriptive Writing Part-II(Writing)",
+  "topics": [
+    {
+      "heading": "Descriptive Writing Part-II(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Indelible”, which means - Impossible to remove, erase, or forget; lasting and permanent.",
+          "text_area": "",
+          "answer": ["The indelible memory of her childhood home stayed with her long after she moved away."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Impediment”, which means - An obstacle or hindrance that makes progress or action difficult.",
+          "text_area": "",
+          "answer": ["A lack of funding became a serious impediment to the progress of the research project."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Perusing”, which means - Reading or examining something carefully; sometimes used loosely to mean browsing.",
+          "text_area": "",
+          "answer": ["He spent the evening perusing the shelves of the old bookstore, searching for rare editions."]
+        },
+        
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "Go through the following character map. Then pick 3-4 traits from the various categories (try to use two or more categories) to describe the person.<br>\"Describe a person based on the following traits\"<ol><li>Physical Traits: Male, medium height, wiry, restless, always in motion</li><li>Facial Features: Brown eyes, permanently sunburned skin, a wide mouth, a gap between the front teeth, and laughter lines at the corners of the eyes</li><li>Hair: Dark, Curly, cut short but growing out unevenly, always slightly damp</li><li>Voice: Loud without meaning to be, laughs before finishing sentences, speaks faster when excited, strong accent</li><li>Clothes: Worn trainers, tracksuit or sports kit almost always, a cap worn backwards, pockets always full of something</li><li>Behaviour/Habits: Always first to arrive, bounces on his heels while waiting, cannot sit still for more than a few minutes, remembers everyone's name after hearing it once, gives nicknames immediately</li></ol>You can use either approach or a mix of both.",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
